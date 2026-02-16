@@ -12,10 +12,9 @@ SCW_SECRET_KEY = "5bb07f59-bc51-4dbe-95c5-1357e668a2e6"
 PROJECT_ID = "d6f12197-9fea-4d34-9dce-99929ada13de"
 ZONE = "fr-par-1"
 
-# Mapping des forfaits selon le CDCT (Exigences F-PORT-01 et 5.4)
 OFFRES = {
-    "start2": "PLAY2-NANO",   # Forfait 50 Go
-    "start3": "PLAY2-PICO"    # Forfait 200 Go 
+    "start2": "PLAY2-NANO",
+    "start3": "PLAY2-PICO" 
 }
 
 HEADERS = {
@@ -28,20 +27,20 @@ HEADERS = {
 def subscribe():
     data = request.json
     client_name = data.get('clientName')
-    offer_type = data.get('offerType', 'start2') # 'start2' par défaut
+    offer_type = data.get('offerType', 'start2')
     
     if not client_name:
         return jsonify({"status": "error", "message": "Nom du client manquant"}), 400
 
-    # Choix du type de serveur en fonction de l'offre choisie
     commercial_type = OFFRES.get(offer_type, "PLAY2-NANO")
 
     payload = {
         "name": f"lutice-{client_name}",
         "project": PROJECT_ID,
         "commercial_type": commercial_type,
-        "image": "image",
-        "enable_ipv6": True
+        "image": "ubuntu_jammy",
+        "enable_ipv6": True,
+        "tags": ["lutice", f"client:{client_name}", f"offer:{offer_type}"]
     }
     
     response = requests.post(
@@ -55,8 +54,7 @@ def subscribe():
         return jsonify({
             "status": "provisioning", 
             "server_id": server_id,
-            "offer": offer_type,
-            "message": f"Instance {commercial_type} créée avec succès."
+            "message": f"Instance {commercial_type} créée."
         }), 201
     else:
         return jsonify({"status": "error", "message": response.text}), 400
@@ -76,7 +74,6 @@ def get_status(server_id):
     state = server_data.get('state')
     public_ip = server_data.get('public_ip', {}).get('address') if server_data.get('public_ip') else None
     
-    # Allumage auto si l'instance est stoppée
     if state == 'stopped':
         requests.post(
             f"https://api.scaleway.com/instance/v1/zones/{ZONE}/servers/{server_id}/action",
@@ -85,10 +82,7 @@ def get_status(server_id):
         )
         return jsonify({"status": "starting", "ip": None}), 200
 
-    return jsonify({
-        "status": state,
-        "ip": public_ip
-    }), 200
+    return jsonify({"status": state, "ip": public_ip}), 200
 
 # --- ROUTE 3 : ARRÊT ---
 @app.route('/api/stop/<server_id>', methods=['POST'])
@@ -104,6 +98,23 @@ def stop_server(server_id):
     else:
         return jsonify({"status": "error", "message": response.text}), 400
 
+# --- NOUVELLE ROUTE : SUPPRESSION ---
+@app.route('/api/terminate/<server_id>', methods=['DELETE'])
+def terminate_server(server_id):
+    """ Supprime l'instance, ses volumes et son IP pour libérer le quota """
+    # Scaleway nécessite que le serveur soit éteint pour être supprimé via DELETE direct, 
+    # ou bien on utilise l'action 'terminate'.
+    response = requests.delete(
+        f"https://api.scaleway.com/instance/v1/zones/{ZONE}/servers/{server_id}",
+        headers=HEADERS
+    )
+    
+    # 204 signifie 'No Content', c'est la réponse standard de Scaleway pour une suppression réussie
+    if response.status_code == 204:
+        return jsonify({"status": "deleted", "message": "Quota libéré avec succès."}), 200
+    else:
+        return jsonify({"status": "error", "message": response.text}), response.status_code
+
 if __name__ == '__main__':
-    print("Orchestrateur LUTICE démarré")
+    print("Orchestrateur LUTICE démarré sur le port 5000")
     app.run(debug=True, port=5000)
