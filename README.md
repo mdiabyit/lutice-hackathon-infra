@@ -20,3 +20,7 @@
 | Supervisor       | [Benoit Foujols](https://github.com/bfoujols)|
 | Dev x   |  |
 | Admin x       |  |
+
+
+
+Trello : [https://trello.com/invite/b/699427d816e652c91553c6ed/ATTIcb56a7c457224a95ce9ca85e92041fc5691A86E3/projet-lutice](url)
