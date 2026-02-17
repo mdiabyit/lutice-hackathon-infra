@@ -7,7 +7,7 @@ HEADERS = {
 }
 PROJECT_ID = "d6f12197-9fea-4d34-9dce-99929ada13de"
 ZONE = "fr-par-1"
-SSH_KEY_D = "COPIE_LA_CLE_PUBLIQUE_DE_D_ICI"
+SSH_KEY_D = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE4ysIDo10eawgZLQuswWmcB4ELhNOpQeeu2AlweFvei ansible@lutice-poc"
 
 def config_la_totale():
     print("--- 1. Configuration du Security Group ---")
