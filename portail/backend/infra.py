@@ -7,8 +7,6 @@ HEADERS = {
 }
 PROJECT_ID = "d6f12197-9fea-4d34-9dce-99929ada13de"
 ZONE = "fr-par-1"
-
-# /!\ DEMANDE À 'D' SA CLÉ PUBLIQUE (elle ressemble à ssh-ed25519 AAA... ou ssh-rsa AAA...)
 SSH_KEY_D = "COPIE_LA_CLE_PUBLIQUE_DE_D_ICI"
 
 def config_la_totale():
