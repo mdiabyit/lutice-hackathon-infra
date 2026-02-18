@@ -9,7 +9,7 @@
     app_path: "/opt/greenlight"
 
     # Accès applicatif (nip.io pour POC)
-    hostname: "51.15.216.143.nip.io"
+    hostname: "51.158.73.2.nip.io"
 
     # Port exposé en POC
     greenlight_port: 3000
