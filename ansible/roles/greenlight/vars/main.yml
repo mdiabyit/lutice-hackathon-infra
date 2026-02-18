@@ -1,9 +1,0 @@
----
-PORT: 80
-greenlight_dir: /opt/greenlight
-greenlight_image: bigbluebutton/greenlight:latest
-postgres_image: postgres:15
-redis_image: redis:7
-greenlight_user_email: "{{ clientEmail }}"
-greenlight_client_name: "{{ clientName }}"
-greenlight_admin_email: admin@lutice.com
