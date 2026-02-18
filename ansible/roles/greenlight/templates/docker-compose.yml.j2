@@ -1,0 +1,30 @@
+version: "3.8"
+services:
+  redis:
+    image: redis:7
+    restart: always
+
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: {{ clientName }}
+      POSTGRES_PASSWORD: greenlightpassword
+      POSTGRES_DB: greenlight
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: always
+
+  greenlight:
+    image: bigbluebutton/greenlight:latest
+    depends_on:
+      - db
+      - redis
+    env_file:
+      - .env
+    ports:
+      - "{{ PORT }}:3000"
+    restart: always
+
+volumes:
+  pgdata:
+
