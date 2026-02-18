@@ -1,0 +1,39 @@
+---
+- name: "LUTICE - INDUSTRIALISATION DEPLOIEMENT GREENLIGHT V3"
+  hosts: all
+  become: yes
+  vars:
+    client_name: "{{ client | default('instance') }}"
+    client_email: "admin@{{ client_name }}.fr"
+    domain_name: "{{ client_name }}.{{ ansible_host }}.nip.io"
+    app_path: "/opt/{{ client_name }}"
+  tasks:
+    - name: 1. Installation Nginx et Certbot
+      apt:
+        name: [nginx, certbot, python3-certbot-nginx]
+        state: present
+        update_cache: yes
+    - name: 2. Configuration Nginx (F-DEPL-04)
+      template:
+        src: ../roles/nginx/templates/greenlight.conf.j2
+        dest: "/etc/nginx/sites-enabled/{{ client_name }}.conf"
+      notify: Reload Nginx
+    - name: 3. Structure des dossiers client
+      file: 
+        path: "{{ app_path }}" 
+        state: directory
+    - name: 4. Déploiement du Compose personnalisé (F-CUST-01)
+      template:
+        src: ../roles/greenlight/templates/docker-compose.yml.j2
+        dest: "{{ app_path }}/docker-compose.yml"
+    - name: 5. Lancement de l'instance (Applique Nom + Config)
+      community.docker.docker_compose_v2:
+        project_src: "{{ app_path }}"
+        state: present
+        recreate: always
+    - name: 6. Sécurisation SSL Certbot (NF-SEC-05)
+      command: certbot --nginx -d {{ domain_name }} --non-interactive --agree-tos -m {{ client_email }}
+      ignore_errors: yes
+  handlers:
+    - name: Reload Nginx
+      service: name=nginx state=reloaded

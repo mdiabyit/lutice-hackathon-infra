@@ -1,0 +1,30 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_USER=greenlight
+      - POSTGRES_PASSWORD=password123
+      - POSTGRES_DB=greenlight
+    volumes:
+      - ./data/db:/var/lib/postgresql/data
+    restart: always
+ 
+  redis:
+    image: redis:7-alpine
+    restart: always
+ 
+  greenlight:
+    image: bigbluebutton/greenlight:latest
+    depends_on:
+      - db
+      - redis
+    environment:
+      - DATABASE_URL=postgresql://greenlight:password123@db:5432/greenlight
+      - REDIS_URL=redis://redis:6379/0
+      - SECRET_KEY_BASE=azerty12345678901234567890
+      - SAFE_HOSTS={{ domain_name }}
+      - SITE_NAME=LUTICE - {{ client_name | capitalize }}
+    ports:
+      - "127.0.0.1:5000:3000"
+    restart: always
