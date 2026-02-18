@@ -31,7 +31,7 @@
         status_code: 200
       register: result
       until: result.status == 200
-      retries: 10
+      retries: 3
       delay: 15
       ignore_errors: yes
       tags:
