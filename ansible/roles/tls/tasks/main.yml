@@ -1,0 +1,20 @@
+---
+- name: Installer Certbot et le plugin Nginx
+  apt:
+    name: 
+      - certbot
+      - python3-certbot-nginx
+    state: present
+ 
+- name: Générer le certificat SSL Let's Encrypt
+  shell: |
+    certbot certonly --nginx --non-interactive --agree-tos \
+    -m {{ clientEmail }} \
+    -d {{ clientName }}.{{ ansible_host }}.nip.io
+  args:
+    creates: "/etc/letsencrypt/live/{{ clientName }}.{{ ansible_host }}.nip.io/fullchain.pem"
+ 
+- name: Recharger Nginx pour appliquer le SSL
+  service:
+    name: nginx
+    state: reloaded
