@@ -18,7 +18,7 @@ def list_instances():
         summary = []
         for s in servers:
             name = s.get('name', '')
-            # FILTRE STRICT : Uniquement les machines de ton groupe 4
+            # FILTRE STRICT : Uniquement les machines du groupe 4
             if "gr4" in name.lower():
                 # Extraction IP (Multi-format)
                 ip_addr = "N/A"
