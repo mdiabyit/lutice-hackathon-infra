@@ -95,6 +95,33 @@ Pour simuler une connectivité Cloud, nous avons implémenté **Ngrok**.
 * **Principe :** Ngrok a créé un tunnel sécurisé exposant notre port `8080` local via une URL publique HTTPS.
 * **Résultat :** Cela nous a permis de valider l'intégralité de la chaîne : **Interface Web ➔ Ngrok ➔ Flask (POC) ➔ Ansible.** * **Sécurité :** Ce tunnel nous a permis de tester le comportement de l'orchestrateur face à des requêtes réelles sans ouvrir de ports de manière permanente sur notre réseau local.
 
+# 🚀 Lutice - Plateforme d'Orchestration Automatisée
+
+## 🏗️ Architecture & Optimisation de l'Arborescence
+Le projet a été structuré de manière modulaire afin de séparer les responsabilités. L'utilisation de **rôles Ansible** permet une maintenance simplifiée et une réutilisation du code pour différents environnements (Multi-cloud).
+
+
+.
+├── ansible.cfg           # Configuration Ansible (optimisation des connexions)
+├── api_ansible.py        # Orchestrateur Flask (API Backend)
+├── flask.log             # Logs d'exécution en temps réel
+├── inventory             # Gestion des parcs serveurs
+│   ├── group_vars        # Variables globales (all.yml)
+│   └── hosts.yml         # Inventaire dynamique
+├── playbooks             # Scénarios de déploiement
+│   ├── provision.yml     # Création de l'infrastructure
+│   ├── docker.yml        # Setup environnement
+│   └── site.yml          # Playbook maître (Point d'entrée)
+├── roles                 # Rôles isolés par fonction
+│   ├── scaleway_provision # Pilotage API Cloud
+│   ├── docker             # Installation moteur
+│   ├── greenlight         # Setup applicatif
+│   ├── nginx              # Configuration Web
+│   ├── tls                # Sécurisation SSL
+│   └── monitoring         # Setup Prometheus/Grafana
+└── vars
+    └── client.yml        # Variables injectées par l'orchestrateur
+
 
 
 ---
@@ -190,27 +217,3 @@ Le développement de ce POC (Proof of Concept) a été riche en enseignements. N
 * **Point bloquant :** Si l'agent (**Node Exporter**) est installé automatiquement, son intégration au tableau de bord central reste manuelle.
 
 ---
-
-## 📊 Supervision et Observabilité (Pôle Monitoring)
-
-Pour garantir la haute disponibilité de nos services, nous avons intégré une stack complète de monitoring (**Prometheus & Grafana**). 
-
-### 🤖 Automatisation et Limites Actuelles
-Dans notre "recette" Ansible, nous avons automatisé l'installation technique du monitoring :
-1. **Côté Client :** Ansible installe et lance automatiquement le conteneur **Docker Node Exporter**.
-2. **Côté Master :** L'instance principale héberge **Grafana** et **Prometheus** sous Docker.
-
-> **⚠️ Note sur l'interconnexion :** Dans cette version, la déclaration de la nouvelle cible dans Prometheus nécessite une **action manuelle**. Il faut renseigner l'adresse IP de l'instance client dans le fichier `prometheus.yml` sur le Master.
-
-### 📈 Visualisation sur Grafana
-Une fois l'IP renseignée, les données remontent instantanément :
-* **Suivi en temps réel :** CPU, RAM, et débit réseau du Master et des clients.
-* **Interface Centralisée :** Un seul point d'entrée pour surveiller l'ensemble du parc.
-
----
-
-## 🚀 Perspectives d'Évolution (V2)
-1. **Automatisation DNS :** Couplage avec une API DNS pour générer des sous-domaines automatiquement.
-2. **Full Monitoring :** Implémentation du **Service Discovery** de Prometheus pour supprimer l'ajout manuel d'IP.
-3. **Orchestration Avancée :** Injecter dynamiquement les certificats SSL Let's Encrypt via le DNS Challenge.
-* **
