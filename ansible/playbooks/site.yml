@@ -1,0 +1,24 @@
+---
+- name: "PHASE 1 : Provisioning Scaleway"
+  hosts: localhost
+  gather_facts: no
+  vars:
+    scw_secret_key: "5bb07f59-bc51-4dbe-95c5-1357e668a2e6"
+    scw_project_id: "d6f12197-9fea-4d34-9dce-99929ada13de"
+    offres_scw:
+      small: { type: "PLAY2-NANO" }
+      medium: { type: "PLAY2-PICO" }
+  roles:
+    - scaleway_provision
+ 
+- name: "PHASE 2 : Configuration SaaS Greenlight"
+  hosts: nouveaux_clients
+  gather_facts: yes
+  vars:
+    # On construit le domaine ici pour qu'il soit injecté dans Nginx et Greenlight
+    domain_name: "{{ api_nom | lower }}.{{ inventory_hostname }}.nip.io"
+    app_path: "/var/www/greenlight-{{ api_nom | lower }}"
+  roles:
+    - docker
+    - nginx
+    - greenlight

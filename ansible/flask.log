@@ -1,0 +1,1582 @@
+nohup: ignoring input
+--- Démarrage de l'API Lutice ---
+Base Directory: /root/ansible
+ * Serving Flask app 'api_ansible'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://51.158.73.2:8080
+Press CTRL+C to quit
+51.158.73.2 - - [20/Feb/2026 10:01:19] "GET /deploy HTTP/1.1" 405 -
+45.142.154.42 - - [20/Feb/2026 10:09:08] code 400, message Bad request syntax ('ÿ\x00\x00\x00\x00\x00\x00\x00\x00\x7f\x03\x01NULL\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00')
+45.142.154.42 - - [20/Feb/2026 10:09:08] "ÿ\x00\x00\x00\x00\x00\x00\x00\x00\x7f\x03\x01NULL\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00" HTTPStatus.BAD_REQUEST -
+45.142.154.42 - - [20/Feb/2026 10:09:30] code 400, message Bad request syntax ('ÿ\x00\x00\x00\x00\x00\x00\x00\x00\x7f\x03\x01NULL\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00')
+45.142.154.42 - - [20/Feb/2026 10:09:30] "ÿ\x00\x00\x00\x00\x00\x00\x00\x00\x7f\x03\x01NULL\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00" HTTPStatus.BAD_REQUEST -
+45.142.154.42 - - [20/Feb/2026 10:09:52] code 400, message Bad request syntax ('ÿ\x00\x00\x00\x00\x00\x00\x00\x00\x7f\x03\x01NULL\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00')
+45.142.154.42 - - [20/Feb/2026 10:09:52] "ÿ\x00\x00\x00\x00\x00\x00\x00\x00\x7f\x03\x01NULL\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00" HTTPStatus.BAD_REQUEST -
+45.142.154.42 - - [20/Feb/2026 10:10:02] code 400, message Bad request version ('À\x13À')
+45.142.154.42 - - [20/Feb/2026 10:10:02] "\x16\x03\x01\x00ò\x01\x00\x00î\x03\x03Æw\x83_^¾÷\x90»Ëä\x01a¨Ï5æ¯¬Ó\x15½Í0I\x83\x88º\x03\x9bä\x02 \x16ÓÒê\x99Åðæq^\x98\x0døèâ\x9cØ\x1d[À;R¥\x12N3AÛh\x87Ç\x9a\x00&À+À/À,À0Ì©Ì¨À\x09À\x13À" HTTPStatus.BAD_REQUEST -
+45.142.154.42 - - [20/Feb/2026 10:10:03] code 400, message Bad request version ('À\x13À')
+45.142.154.42 - - [20/Feb/2026 10:10:03] "\x16\x03\x01\x00ò\x01\x00\x00î\x03\x03\x1bJ\x83ú.­bk\x84!Ñ4EZç\x83R¢\x99\x98\x98c%p\x04¿Õ\x07^?Ký ãH\x10ápô\x98ÅPÐÏºqTÉ\x91\x90Eú¢ÿËÀ\x0cÜÓö\x84-gs\x85\x00&À+À/À,À0Ì©Ì¨À\x09À\x13À" HTTPStatus.BAD_REQUEST -
+45.142.154.42 - - [20/Feb/2026 10:10:03] "GET /v1/vector/collections/describe HTTP/1.1" 404 -
+45.142.154.42 - - [20/Feb/2026 10:10:03] "GET /v1 HTTP/1.1" 404 -
+45.142.154.42 - - [20/Feb/2026 10:10:04] "GET / HTTP/1.1" 404 -
+45.142.154.42 - - [20/Feb/2026 10:10:05] "GET / HTTP/1.1" 404 -
+45.142.154.42 - - [20/Feb/2026 10:10:05] "GET /favicon.ico HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 10:20:15] "POST /deploy HTTP/1.1" 202 -
+51.158.73.2 - - [20/Feb/2026 10:21:08] "POST /deploy HTTP/1.1" 202 -
+
+📩 [RECU] Requête reçue pour : test-api-grp4-clem (test@exemple.com)
+🚀 [THREAD] Lancement du déploiement pour test-api-grp4-clem...
+
+📩 [RECU] Requête reçue pour : salimmm (salim@test.com)
+🚀 [THREAD] Lancement du déploiement pour salimmm...
+--- ANSIBLE OUTPUT FOR test-api-grp4-clem ---
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.15.198.51]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.15.198.51]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [51.15.198.51]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [51.15.198.51]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [51.15.198.51]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [51.15.198.51]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+changed: [51.15.198.51]
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [51.15.198.51]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [51.15.198.51]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [51.15.198.51]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+changed: [51.15.198.51]
+
+TASK [greenlight : Attente du boot (Migration DB)] *****************************
+Pausing for 40 seconds
+ok: [51.15.198.51]
+
+TASK [greenlight : 4. Personnalisation via Rails Runner] ***********************
+fatal: [51.15.198.51]: FAILED! => {"changed": true, "cmd": "docker exec greenlight-test-api-grp4-clem bundle exec rails runner \"\nSiteSetting.create_or_find_by(name: 'site_name').update(value: 'LUTICE - Test-api-grp4-clem');\nSiteSetting.create_or_find_by(name: 'branding_image').update(value: '');\n\"\n", "delta": "0:00:00.015944", "end": "2026-02-20 10:22:30.769178", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 10:22:30.753234", "stderr": "Error response from daemon: No such container: greenlight-test-api-grp4-clem", "stderr_lines": ["Error response from daemon: No such container: greenlight-test-api-grp4-clem"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+RUNNING HANDLER [nginx : Reload Nginx] *****************************************
+changed: [51.15.198.51]
+
+PLAY RECAP *********************************************************************
+51.15.198.51               : ok=14   changed=11   unreachable=0    failed=0    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.15.198.51 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+✅ [SUCCÈS] Déploiement terminé pour test-api-grp4-clem
+--- ANSIBLE OUTPUT FOR salimmm ---
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.15.237.67]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.15.237.67]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [51.15.237.67]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [51.15.237.67]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [51.15.237.67]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [51.15.237.67]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+changed: [51.15.237.67]
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [51.15.237.67]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [51.15.237.67]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [51.15.237.67]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+changed: [51.15.237.67]
+
+TASK [greenlight : Attente du boot (Migration DB)] *****************************
+Pausing for 40 seconds
+ok: [51.15.237.67]
+
+TASK [greenlight : 4. Personnalisation via Rails Runner] ***********************
+fatal: [51.15.237.67]: FAILED! => {"changed": true, "cmd": "docker exec greenlight-salimmm bundle exec rails runner \"\nSiteSetting.create_or_find_by(name: 'site_name').update(value: 'LUTICE - Salimmm');\nSiteSetting.create_or_find_by(name: 'branding_image').update(value: '');\n\"\n", "delta": "0:00:00.018894", "end": "2026-02-20 10:23:38.356101", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 10:23:38.337207", "stderr": "Error response from daemon: No such container: greenlight-salimmm", "stderr_lines": ["Error response from daemon: No such container: greenlight-salimmm"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+RUNNING HANDLER [nginx : Reload Nginx] *****************************************
+changed: [51.15.237.67]
+
+PLAY RECAP *********************************************************************
+51.15.237.67               : ok=14   changed=11   unreachable=0    failed=0    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+77.133.249.178 - - [20/Feb/2026 10:30:26] "POST /deploy HTTP/1.1" 202 -
+176.65.149.17 - - [20/Feb/2026 10:31:00] "GET /docker-compose.yml HTTP/1.1" 404 -
+176.65.149.17 - - [20/Feb/2026 10:31:00] "GET /.git/config HTTP/1.1" 404 -
+176.65.149.17 - - [20/Feb/2026 10:31:02] "GET /.env.local HTTP/1.1" 404 -
+176.65.149.17 - - [20/Feb/2026 10:31:07] "GET /wp-config.php HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 10:35:40] "POST /deploy HTTP/1.1" 202 -
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.15.237.67 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+✅ [SUCCÈS] Déploiement terminé pour salimmm
+
+📩 [RECU] Requête reçue pour : test-api-grp4-clem-email (ckementmaillet94@gmail.com)
+🚀 [THREAD] Lancement du déploiement pour test-api-grp4-clem-email...
+--- ANSIBLE OUTPUT FOR test-api-grp4-clem-email ---
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [163.172.181.157]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [163.172.181.157]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [163.172.181.157]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [163.172.181.157]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [163.172.181.157]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [163.172.181.157]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+changed: [163.172.181.157]
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [163.172.181.157]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [163.172.181.157]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [163.172.181.157]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+changed: [163.172.181.157]
+
+TASK [greenlight : Attente du boot (Migration DB)] *****************************
+Pausing for 40 seconds
+ok: [163.172.181.157]
+
+TASK [greenlight : 4. Personnalisation via Rails Runner] ***********************
+fatal: [163.172.181.157]: FAILED! => {"changed": true, "cmd": "docker exec greenlight-test-api-grp4-clem-email bundle exec rails runner \"\nSiteSetting.create_or_find_by(name: 'site_name').update(value: 'LUTICE - Test-api-grp4-clem-email');\nSiteSetting.create_or_find_by(name: 'branding_image').update(value: '');\n\"\n", "delta": "0:00:00.015436", "end": "2026-02-20 10:32:57.883688", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 10:32:57.868252", "stderr": "Error response from daemon: No such container: greenlight-test-api-grp4-clem-email", "stderr_lines": ["Error response from daemon: No such container: greenlight-test-api-grp4-clem-email"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+RUNNING HANDLER [nginx : Reload Nginx] *****************************************
+changed: [163.172.181.157]
+
+PLAY RECAP *********************************************************************
+163.172.181.157            : ok=14   changed=11   unreachable=0    failed=0    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 163.172.181.157 is using the discovered
+Python interpreter at /usr/bin/python3.10, but future installation of another
+Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+✅ [SUCCÈS] Déploiement terminé pour test-api-grp4-clem-email
+
+📩 [RECU] Requête reçue pour : test-api-grp4-clem-email (ckementmaillet94@gmail.com)
+🚀 [THREAD] Lancement du déploiement pour test-api-grp4-clem-email...
+--- ANSIBLE OUTPUT FOR test-api-grp4-clem-email ---
+176.65.139.9 - - [20/Feb/2026 10:43:11] "GET /login HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 10:47:23] "POST /deploy HTTP/1.1" 202 -
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.15.216.143]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.15.216.143]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [51.15.216.143]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [51.15.216.143]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [51.15.216.143]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [51.15.216.143]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+changed: [51.15.216.143]
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [51.15.216.143]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [51.15.216.143]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [51.15.216.143]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+changed: [51.15.216.143]
+
+TASK [greenlight : Attente du boot (Migration DB)] *****************************
+Pausing for 40 seconds
+ok: [51.15.216.143]
+
+TASK [greenlight : 4. Personnalisation via Rails Runner] ***********************
+fatal: [51.15.216.143]: FAILED! => {"changed": true, "cmd": "docker exec greenlight-test-api-grp4-clem-email bundle exec rails runner \"\nSiteSetting.create_or_find_by(name: 'site_name').update(value: 'LUTICE - Test-api-grp4-clem-email');\nSiteSetting.create_or_find_by(name: 'branding_image').update(value: '');\n\"\n", "delta": "0:00:00.016311", "end": "2026-02-20 10:37:54.721994", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 10:37:54.705683", "stderr": "Error response from daemon: No such container: greenlight-test-api-grp4-clem-email", "stderr_lines": ["Error response from daemon: No such container: greenlight-test-api-grp4-clem-email"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+RUNNING HANDLER [nginx : Reload Nginx] *****************************************
+changed: [51.15.216.143]
+
+PLAY RECAP *********************************************************************
+51.15.216.143              : ok=14   changed=11   unreachable=0    failed=0    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.15.216.143 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+✅ [SUCCÈS] Déploiement terminé pour test-api-grp4-clem-email
+
+📩 [RECU] Requête reçue pour : test-api-grp4-clem-email (ckementmaillet94@gmail.com)
+🚀 [THREAD] Lancement du déploiement pour test-api-grp4-clem-email...
+--- ANSIBLE OUTPUT FOR test-api-grp4-clem-email ---
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.158.127.103]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.158.127.103]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [51.158.127.103]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [51.158.127.103]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [51.158.127.103]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [51.158.127.103]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+changed: [51.158.127.103]
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [51.158.127.103]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [51.158.127.103]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [51.158.127.103]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+changed: [51.158.127.103]
+
+TASK [greenlight : Attente du boot (Migration DB)] *****************************
+Pausing for 40 seconds
+ok: [51.158.127.103]
+
+TASK [greenlight : 4. Personnalisation via Rails Runner] ***********************
+fatal: [51.158.127.103]: FAILED! => {"changed": true, "cmd": "docker exec greenlight-test-api-grp4-clem-email bundle exec rails runner \"\nSiteSetting.create_or_find_by(name: 'site_name').update(value: 'LUTICE - Test-api-grp4-clem-email');\nSiteSetting.create_or_find_by(name: 'branding_image').update(value: '');\n\"\n", "delta": "0:00:00.015059", "end": "2026-02-20 10:49:39.814246", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 10:49:39.799187", "stderr": "Error response from daemon: No such container: greenlight-test-api-grp4-clem-email", "stderr_lines": ["Error response from daemon: No such container: greenlight-test-api-grp4-clem-email"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+RUNNING HANDLER [nginx : Reload Nginx] *****************************************
+changed: [51.158.127.103]
+
+PLAY RECAP *********************************************************************
+51.158.127.103             : ok=14   changed=11   unreachable=0    failed=0    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+77.133.249.178 - - [20/Feb/2026 10:52:49] "POST /deploy HTTP/1.1" 202 -
+89.42.231.241 - - [20/Feb/2026 10:54:59] "GET / HTTP/1.1" 404 -
+64.227.21.251 - - [20/Feb/2026 10:56:15] "POST /deploy HTTP/1.1" 202 -
+51.158.73.2 - - [20/Feb/2026 11:10:14] "POST /deploy HTTP/1.1" 202 -
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.158.127.103 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+✅ [SUCCÈS] Déploiement terminé pour test-api-grp4-clem-email
+
+📩 [RECU] Requête reçue pour : test-api-grp4-clem-email (ckementmaillet94@gmail.com)
+🚀 [THREAD] Lancement du déploiement pour test-api-grp4-clem-email...
+--- ANSIBLE OUTPUT FOR test-api-grp4-clem-email ---
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [163.172.180.142]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+fatal: [163.172.180.142]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Shared connection to 163.172.180.142 closed.", "unreachable": true}
+
+PLAY RECAP *********************************************************************
+163.172.180.142            : ok=1    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 163.172.180.142 is using the discovered
+Python interpreter at /usr/bin/python3.10, but future installation of another
+Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+❌ [ERREUR] Ansible a échoué avec le code 4
+
+📩 [RECU] Requête reçue pour : test-api-grp4-test-email (ckementmaillet94@gmail.com)
+🚀 [THREAD] Lancement du déploiement pour test-api-grp4-test-email...
+--- ANSIBLE OUTPUT FOR test-api-grp4-test-email ---
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [163.172.181.157]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [163.172.181.157]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [163.172.181.157]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [163.172.181.157]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [163.172.181.157]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [163.172.181.157]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+changed: [163.172.181.157]
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [163.172.181.157]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [163.172.181.157]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [163.172.181.157]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+changed: [163.172.181.157]
+
+TASK [greenlight : Attente du boot (Migration DB)] *****************************
+Pausing for 40 seconds
+ok: [163.172.181.157]
+
+TASK [greenlight : 4. Personnalisation via Rails Runner] ***********************
+fatal: [163.172.181.157]: FAILED! => {"changed": true, "cmd": "docker exec greenlight-test-api-grp4-test-email bundle exec rails runner \"\nSiteSetting.create_or_find_by(name: 'site_name').update(value: 'LUTICE - Test-api-grp4-test-email');\nSiteSetting.create_or_find_by(name: 'branding_image').update(value: '');\n\"\n", "delta": "0:00:00.015511", "end": "2026-02-20 10:58:44.810219", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 10:58:44.794708", "stderr": "Error response from daemon: No such container: greenlight-test-api-grp4-test-email", "stderr_lines": ["Error response from daemon: No such container: greenlight-test-api-grp4-test-email"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+RUNNING HANDLER [nginx : Reload Nginx] *****************************************
+changed: [163.172.181.157]
+
+PLAY RECAP *********************************************************************
+163.172.181.157            : ok=14   changed=11   unreachable=0    failed=0    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 163.172.181.157 is using the discovered
+Python interpreter at /usr/bin/python3.10, but future installation of another
+Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+✅ [SUCCÈS] Déploiement terminé pour test-api-grp4-test-email
+
+📩 [RECU] Requête reçue pour : salimd (salim@test.com)
+🚀 [THREAD] Lancement du déploiement pour salimd...
+--- ANSIBLE OUTPUT FOR salimd ---
+204.76.203.233 - - [20/Feb/2026 11:20:24] "CONNECT ipv4.icanhazip.com:443 HTTP/1.1" 404 -
+204.76.203.233 - - [20/Feb/2026 11:20:40] "CONNECT ipv4.icanhazip.com:443 HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:24:45] "POST /deploy HTTP/1.1" 202 -
+77.133.249.178 - - [20/Feb/2026 11:24:50] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:24:55] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:25:00] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:25:05] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:25:10] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:25:15] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:25:21] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:25:26] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:25:31] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:25:36] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:25:42] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:25:47] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:25:52] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:25:57] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:26:03] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:26:08] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:26:13] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:26:18] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:26:24] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:26:29] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:26:34] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:26:39] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:26:44] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:26:49] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:26:54] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.158.127.103]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.158.127.103]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [51.158.127.103]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [51.158.127.103]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [51.158.127.103]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [51.158.127.103]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+changed: [51.158.127.103]
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [51.158.127.103]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [51.158.127.103]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [51.158.127.103]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+changed: [51.158.127.103]
+
+TASK [greenlight : Attente du boot (Migration DB)] *****************************
+Pausing for 40 seconds
+ok: [51.158.127.103]
+
+TASK [greenlight : 4. Personnalisation via Rails Runner] ***********************
+fatal: [51.158.127.103]: FAILED! => {"changed": true, "cmd": "docker exec greenlight-salimd bundle exec rails runner \"\nSiteSetting.create_or_find_by(name: 'site_name').update(value: 'LUTICE - Salimd');\nSiteSetting.create_or_find_by(name: 'branding_image').update(value: '');\n\"\n", "delta": "0:00:00.029775", "end": "2026-02-20 11:12:22.250828", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 11:12:22.221053", "stderr": "Error response from daemon: No such container: greenlight-salimd", "stderr_lines": ["Error response from daemon: No such container: greenlight-salimd"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+RUNNING HANDLER [nginx : Reload Nginx] *****************************************
+changed: [51.158.127.103]
+
+PLAY RECAP *********************************************************************
+51.158.127.103             : ok=14   changed=11   unreachable=0    failed=0    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.158.127.103 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+✅ [SUCCÈS] Déploiement terminé pour salimd
+
+📩 [RECU] Requête reçue pour : test-api-grp4-clem-email (ckementmaillet94@gmail.com)
+🚀 [THREAD] Lancement du déploiement pour test-api-grp4-clem-email...
+--- ANSIBLE OUTPUT FOR test-api-grp4-clem-email ---
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.15.131.183]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.15.131.183]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [51.15.131.183]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [51.15.131.183]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [51.15.131.183]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [51.15.131.183]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+changed: [51.15.131.183]
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [51.15.131.183]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [51.15.131.183]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [51.15.131.183]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+changed: [51.15.131.183]
+
+TASK [greenlight : Attente du boot (Migration DB)] *****************************
+Pausing for 40 seconds
+ok: [51.15.131.183]
+
+TASK [greenlight : 4. Personnalisation via Rails Runner] ***********************
+fatal: [51.15.131.183]: FAILED! => {"changed": true, "cmd": "docker exec greenlight-test-api-grp4-clem-email bundle exec rails runner \"\nSiteSetting.create_or_find_by(name: 'site_name').update(value: 'LUTICE - Test-api-grp4-clem-email');\nSiteSetting.create_or_find_by(name: 'branding_image').update(value: '');\n\"\n", "delta": "0:00:00.019597", "end": "2026-02-20 11:26:56.129720", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 11:26:56.110123", "stderr": "Error response from daemon: No such container: greenlight-test-api-grp4-clem-email", "stderr_lines": ["Error response from daemon: No such container: greenlight-test-api-grp4-clem-email"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+RUNNING HANDLER [nginx : Reload Nginx] *****************************************
+changed: [51.15.131.183]
+
+PLAY RECAP *********************************************************************
+51.15.131.183              : ok=14   changed=11   unreachable=0    failed=0    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+77.133.249.178 - - [20/Feb/2026 11:27:00] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:27:05] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:27:10] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:27:15] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:27:20] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:27:26] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:27:31] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:27:36] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:27:42] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:27:47] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:27:52] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:27:58] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:28:03] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:28:08] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:28:13] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:28:19] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:28:24] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:28:29] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:28:34] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:28:39] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:28:44] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:28:50] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:28:55] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:29:00] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:29:05] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:29:10] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:29:16] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:29:21] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:29:26] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:29:31] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:29:36] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:29:41] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+51.158.73.2 - - [20/Feb/2026 11:33:32] "POST /deploy HTTP/1.1" 202 -
+77.133.249.178 - - [20/Feb/2026 11:34:27] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:34:27] "POST /deploy HTTP/1.1" 202 -
+77.133.249.178 - - [20/Feb/2026 11:34:32] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:34:37] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:34:43] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:34:48] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:34:53] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:34:58] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:35:04] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:37:31] "POST /deploy HTTP/1.1" 202 -
+77.133.249.178 - - [20/Feb/2026 11:37:36] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.15.131.183 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+✅ [SUCCÈS] Déploiement terminé pour test-api-grp4-clem-email
+
+📩 [RECU] Requête reçue pour : salimda (salim@test.com)
+🚀 [THREAD] Lancement du déploiement pour salimda...
+
+📩 [RECU] Requête reçue pour : test-api-grp4-clem-email (ckementmaillet94@gmail.com)
+🚀 [THREAD] Lancement du déploiement pour test-api-grp4-clem-email...
+--- ANSIBLE OUTPUT FOR test-api-grp4-clem-email ---
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.15.142.134]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.15.142.134]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [51.15.142.134]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+fatal: [51.15.142.134]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Shared connection to 51.15.142.134 closed.", "unreachable": true}
+
+PLAY RECAP *********************************************************************
+51.15.142.134              : ok=3    changed=1    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.15.142.134 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+❌ [ERREUR] Ansible a échoué avec le code 4
+--- ANSIBLE OUTPUT FOR salimda ---
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.15.131.183]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.15.131.183]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [51.15.131.183]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [51.15.131.183]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [51.15.131.183]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [51.15.131.183]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+changed: [51.15.131.183]
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [51.15.131.183]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [51.15.131.183]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [51.15.131.183]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+changed: [51.15.131.183]
+
+TASK [greenlight : Attente du boot (Migration DB)] *****************************
+Pausing for 40 seconds
+ok: [51.15.131.183]
+
+TASK [greenlight : 4. Personnalisation via Rails Runner] ***********************
+fatal: [51.15.131.183]: FAILED! => {"changed": true, "cmd": "docker exec greenlight-salimda bundle exec rails runner \"\nSiteSetting.create_or_find_by(name: 'site_name').update(value: 'LUTICE - Salimda');\nSiteSetting.create_or_find_by(name: 'branding_image').update(value: '');\n\"\n", "delta": "0:00:00.013692", "end": "2026-02-20 11:35:52.543026", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 11:35:52.529334", "stderr": "Error response from daemon: No such container: greenlight-salimda", "stderr_lines": ["Error response from daemon: No such container: greenlight-salimda"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+RUNNING HANDLER [nginx : Reload Nginx] *****************************************
+changed: [51.15.131.183]
+
+PLAY RECAP *********************************************************************
+51.15.131.183              : ok=14   changed=11   unreachable=0    failed=0    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.15.131.183 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+✅ [SUCCÈS] Déploiement terminé pour salimda
+
+📩 [RECU] Requête reçue pour : test-api-grp4-clem-email (ckementmaillet94@gmail.com)
+🚀 [THREAD] Lancement du déploiement pour test-api-grp4-clem-email...
+--- ANSIBLE OUTPUT FOR test-api-grp4-clem-email ---
+77.133.249.178 - - [20/Feb/2026 11:41:00] "POST /deploy HTTP/1.1" 202 -
+77.133.249.178 - - [20/Feb/2026 11:41:06] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+64.227.21.251 - - [20/Feb/2026 11:41:07] "POST /deploy HTTP/1.1" 202 -
+64.227.21.251 - - [20/Feb/2026 11:45:51] "GET /status/test-api-grp4-clem-email HTTP/1.1" 404 -
+77.133.249.178 - - [20/Feb/2026 11:49:43] "POST /deploy HTTP/1.1" 202 -
+77.133.249.178 - - [20/Feb/2026 11:49:49] "GET /status/test-grp4-test-email HTTP/1.1" 404 -
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.15.142.134]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.15.142.134]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+fatal: [51.15.142.134]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Shared connection to 51.15.142.134 closed.", "unreachable": true}
+
+PLAY RECAP *********************************************************************
+51.15.142.134              : ok=2    changed=1    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.15.142.134 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+❌ [ERREUR] Ansible a échoué avec le code 4
+
+📩 [RECU] Requête reçue pour : test-api-grp4-clem-email (ckementmaillet94@gmail.com)
+🚀 [THREAD] Lancement du déploiement pour test-api-grp4-clem-email...
+
+📩 [RECU] Requête reçue pour : test-api-grp4-test-email (ckementmaillet94@gmail.com)
+🚀 [THREAD] Lancement du déploiement pour test-api-grp4-test-email...
+--- ANSIBLE OUTPUT FOR test-api-grp4-clem-email ---
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.15.201.230]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.15.201.230]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [51.15.201.230]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [51.15.201.230]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [51.15.201.230]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [51.15.201.230]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+changed: [51.15.201.230]
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [51.15.201.230]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [51.15.201.230]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [51.15.201.230]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+changed: [51.15.201.230]
+
+TASK [greenlight : Attente du boot (Migration DB)] *****************************
+Pausing for 40 seconds
+ok: [51.15.201.230]
+
+TASK [greenlight : 4. Personnalisation via Rails Runner] ***********************
+fatal: [51.15.201.230]: FAILED! => {"changed": true, "cmd": "docker exec greenlight-test-api-grp4-clem-email bundle exec rails runner \"\nSiteSetting.create_or_find_by(name: 'site_name').update(value: 'LUTICE - Test-api-grp4-clem-email');\nSiteSetting.create_or_find_by(name: 'branding_image').update(value: '');\n\"\n", "delta": "0:00:00.020080", "end": "2026-02-20 11:43:21.110984", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 11:43:21.090904", "stderr": "Error response from daemon: No such container: greenlight-test-api-grp4-clem-email", "stderr_lines": ["Error response from daemon: No such container: greenlight-test-api-grp4-clem-email"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+RUNNING HANDLER [nginx : Reload Nginx] *****************************************
+changed: [51.15.201.230]
+
+PLAY RECAP *********************************************************************
+51.15.201.230              : ok=14   changed=11   unreachable=0    failed=0    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.15.201.230 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+✅ [SUCCÈS] Déploiement terminé pour test-api-grp4-clem-email
+
+📩 [RECU] Requête reçue pour : test-grp4-test-email (ckementmaillet94@gmail.com)
+🚀 [THREAD] Lancement du déploiement pour test-grp4-test-email...
+--- ANSIBLE OUTPUT FOR test-api-grp4-test-email ---
+64.227.21.251 - - [20/Feb/2026 11:50:17] "GET /status/test-grp4-test-email HTTP/1.1" 404 -
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.15.212.15]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.15.212.15]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [51.15.212.15]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [51.15.212.15]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [51.15.212.15]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [51.15.212.15]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+fatal: [51.15.212.15]: FAILED! => {"changed": true, "cmd": ["certbot", "--nginx", "-d", "test-api-grp4-test-email.51.15.212.15.nip.io", "--non-interactive", "--agree-tos", "-m", "ckementmaillet94@gmail.com"], "delta": "0:00:01.028354", "end": "2026-02-20 11:42:16.497644", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 11:42:15.469290", "stderr": "Saving debug log to /var/log/letsencrypt/letsencrypt.log\nAn unexpected error occurred:\nrequests.exceptions.ConnectionError: HTTPSConnectionPool(host='acme-v02.api.letsencrypt.org', port=443): Max retries exceeded with url: /directory (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f672e75cd60>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))\nAsk for help or search for solutions at https://community.letsencrypt.org. See the logfile /var/log/letsencrypt/letsencrypt.log or re-run Certbot with -v for more details.", "stderr_lines": ["Saving debug log to /var/log/letsencrypt/letsencrypt.log", "An unexpected error occurred:", "requests.exceptions.ConnectionError: HTTPSConnectionPool(host='acme-v02.api.letsencrypt.org', port=443): Max retries exceeded with url: /directory (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f672e75cd60>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))", "Ask for help or search for solutions at https://community.letsencrypt.org. See the logfile /var/log/letsencrypt/letsencrypt.log or re-run Certbot with -v for more details."], "stdout": "", "stdout_lines": []}
+...ignoring
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [51.15.212.15]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [51.15.212.15]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [51.15.212.15]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+fatal: [51.15.212.15]: FAILED! => {"msg": "Failed to connect to the host via ssh: ssh: connect to host 51.15.212.15 port 22: Connection refused"}
+
+PLAY RECAP *********************************************************************
+51.15.212.15               : ok=10   changed=8    unreachable=0    failed=1    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.15.212.15 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: sftp transfer mechanism failed on [51.15.212.15]. Use
+ANSIBLE_DEBUG=1 to see detailed information
+[WARNING]: scp transfer mechanism failed on [51.15.212.15]. Use ANSIBLE_DEBUG=1
+to see detailed information
+
+--- END OF OUTPUT ---
+❌ [ERREUR] Ansible a échoué avec le code 2
+--- ANSIBLE OUTPUT FOR test-grp4-test-email ---
+77.133.249.178 - - [20/Feb/2026 11:54:24] "POST /deploy HTTP/1.1" 202 -
+77.133.249.178 - - [20/Feb/2026 11:54:31] "GET /status/test-clem-grp4-email HTTP/1.1" 404 -
+64.227.21.251 - - [20/Feb/2026 11:55:15] "GET /status/test-grp4-test-email HTTP/1.1" 404 -
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.15.212.15]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.15.212.15]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [51.15.212.15]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [51.15.212.15]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [51.15.212.15]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [51.15.212.15]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+changed: [51.15.212.15]
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [51.15.212.15]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [51.15.212.15]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [51.15.212.15]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+changed: [51.15.212.15]
+
+TASK [greenlight : Attente du boot (Migration DB)] *****************************
+Pausing for 40 seconds
+ok: [51.15.212.15]
+
+TASK [greenlight : 4. Personnalisation via Rails Runner] ***********************
+fatal: [51.15.212.15]: FAILED! => {"changed": true, "cmd": "docker exec greenlight-test-grp4-test-email bundle exec rails runner \"\nSiteSetting.create_or_find_by(name: 'site_name').update(value: 'LUTICE - Test-grp4-test-email');\nSiteSetting.create_or_find_by(name: 'branding_image').update(value: '');\n\"\n", "delta": "0:00:00.016054", "end": "2026-02-20 11:51:58.031968", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 11:51:58.015914", "stderr": "Error response from daemon: No such container: greenlight-test-grp4-test-email", "stderr_lines": ["Error response from daemon: No such container: greenlight-test-grp4-test-email"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+RUNNING HANDLER [nginx : Reload Nginx] *****************************************
+changed: [51.15.212.15]
+
+PLAY RECAP *********************************************************************
+51.15.212.15               : ok=14   changed=11   unreachable=0    failed=0    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.15.212.15 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+✅ [SUCCÈS] Déploiement terminé pour test-grp4-test-email
+
+📩 [RECU] Requête reçue pour : test-clem-grp4-email (ckementmaillet94@gmail.com)
+🚀 [THREAD] Lancement du déploiement pour test-clem-grp4-email...
+--- ANSIBLE OUTPUT FOR test-clem-grp4-email ---
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.15.214.120]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.15.214.120]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [51.15.214.120]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [51.15.214.120]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [51.15.214.120]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [51.15.214.120]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+changed: [51.15.214.120]
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [51.15.214.120]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [51.15.214.120]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [51.15.214.120]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+changed: [51.15.214.120]
+
+TASK [greenlight : Attente du boot (Migration DB)] *****************************
+Pausing for 40 seconds
+ok: [51.15.214.120]
+
+TASK [greenlight : 4. Personnalisation via Rails Runner] ***********************
+fatal: [51.15.214.120]: FAILED! => {"changed": true, "cmd": "docker exec greenlight-test-clem-grp4-email bundle exec rails runner \"\nSiteSetting.create_or_find_by(name: 'site_name').update(value: 'LUTICE - Test-clem-grp4-email');\nSiteSetting.create_or_find_by(name: 'branding_image').update(value: '');\n\"\n", "delta": "0:00:00.017843", "end": "2026-02-20 11:56:51.076053", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 11:56:51.058210", "stderr": "Error response from daemon: No such container: greenlight-test-clem-grp4-email", "stderr_lines": ["Error response from daemon: No such container: greenlight-test-clem-grp4-email"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+RUNNING HANDLER [nginx : Reload Nginx] *****************************************
+changed: [51.15.214.120]
+
+PLAY RECAP *********************************************************************
+51.15.214.120              : ok=14   changed=11   unreachable=0    failed=0    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+176.65.139.9 - - [20/Feb/2026 11:58:08] "GET /login HTTP/1.1" 404 -
+51.158.73.2 - - [20/Feb/2026 11:58:15] "POST /deploy HTTP/1.1" 202 -
+77.133.249.178 - - [20/Feb/2026 12:01:14] "POST /deploy HTTP/1.1" 202 -
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.15.214.120 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+✅ [SUCCÈS] Déploiement terminé pour test-clem-grp4-email
+
+📩 [RECU] Requête reçue pour : salimdao (salim@test.com)
+🚀 [THREAD] Lancement du déploiement pour salimdao...
+--- ANSIBLE OUTPUT FOR salimdao ---
+
+PLAY [PHASE 1 : Provisioning Scaleway] *****************************************
+
+TASK [scaleway_provision : 0.1. Récupérer l'image Ubuntu Jammy] ****************
+ok: [localhost]
+
+TASK [scaleway_provision : 0.2. Réserver une adresse IP publique] **************
+ok: [localhost]
+
+TASK [scaleway_provision : 1. Création de l'instance via API] ******************
+ok: [localhost]
+
+TASK [scaleway_provision : 1.1. Démarrage de l'instance] ***********************
+ok: [localhost]
+
+TASK [scaleway_provision : 2. Sauvegarde de l'IP pour l'Orchestrateur] *********
+changed: [localhost]
+
+TASK [scaleway_provision : 3. Attente du démarrage SSH] ************************
+ok: [localhost]
+
+TASK [scaleway_provision : 4. AJOUT DYNAMIQUE DU SERVEUR DANS L'INVENTAIRE] ****
+changed: [localhost]
+
+PLAY [PHASE 2 : Configuration SaaS Greenlight] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [51.15.212.15]
+
+TASK [docker : Installer Docker et Docker Compose (version native Ubuntu)] *****
+changed: [51.15.212.15]
+
+TASK [docker : S'assurer que Docker est démarré et activé] *********************
+ok: [51.15.212.15]
+
+TASK [nginx : Installation Nginx et Certbot] ***********************************
+changed: [51.15.212.15]
+
+TASK [nginx : Suppression du Vhost par défaut d'Nginx] *************************
+changed: [51.15.212.15]
+
+TASK [nginx : Configuration du Vhost Nginx pour le client] *********************
+changed: [51.15.212.15]
+
+TASK [nginx : Activation du SSL avec Certbot] **********************************
+changed: [51.15.212.15]
+
+TASK [greenlight : 1. Création du dossier du client] ***************************
+changed: [51.15.212.15]
+
+TASK [greenlight : 1.1. Génération du fichier .env] ****************************
+changed: [51.15.212.15]
+
+TASK [greenlight : 2. Génération du Docker Compose] ****************************
+changed: [51.15.212.15]
+
+TASK [greenlight : 3. Lancement des conteneurs] ********************************
+changed: [51.15.212.15]
+
+TASK [greenlight : Attente du boot (Migration DB)] *****************************
+Pausing for 40 seconds
+ok: [51.15.212.15]
+
+TASK [greenlight : 4. Personnalisation via Rails Runner] ***********************
+fatal: [51.15.212.15]: FAILED! => {"changed": true, "cmd": "docker exec greenlight-salimdao bundle exec rails runner \"\nSiteSetting.create_or_find_by(name: 'site_name').update(value: 'LUTICE - Salimdao');\nSiteSetting.create_or_find_by(name: 'branding_image').update(value: '');\n\"\n", "delta": "0:00:00.016938", "end": "2026-02-20 12:00:40.811609", "msg": "non-zero return code", "rc": 1, "start": "2026-02-20 12:00:40.794671", "stderr": "Error response from daemon: No such container: greenlight-salimdao", "stderr_lines": ["Error response from daemon: No such container: greenlight-salimdao"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+RUNNING HANDLER [nginx : Reload Nginx] *****************************************
+changed: [51.15.212.15]
+
+PLAY RECAP *********************************************************************
+51.15.212.15               : ok=14   changed=11   unreachable=0    failed=0    skipped=0    rescued=0    ignored=1   
+localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+[WARNING]: Platform linux on host 51.15.212.15 is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+--- END OF OUTPUT ---
+✅ [SUCCÈS] Déploiement terminé pour salimdao
+
+📩 [RECU] Requête reçue pour : test-api-grp4-clem-email (ckementmaillet94@gmail.com)
+🚀 [THREAD] Lancement du déploiement pour test-api-grp4-clem-email...
+--- ANSIBLE OUTPUT FOR test-api-grp4-clem-email ---

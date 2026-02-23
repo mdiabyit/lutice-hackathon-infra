@@ -1,0 +1,58 @@
+---
+
+- name: "F-CUST-01 : Personnalisation du nom de l'instance"
+
+  shell: |
+
+    docker exec greenlight-greenlight-1 bundle exec rails runner "Setting.find_by(var: 'site_name')&.update(value: 'LUTICE - {{ client_name | capitalize }}')"
+
+  register: customize_name
+
+  changed_when: "'true' in customize_name.stdout"
+ 
+- name: "Vérifier si le dossier des assets existe sur le serveur"
+
+  file:
+
+    path: "{{ app_path }}/assets"
+
+    state: directory
+
+    mode: '0755'
+ 
+- name: "NF-SEC-01 : Sécuriser les permissions du dossier des assets"
+
+  file:
+
+    path: "{{ app_path }}/assets"
+
+    owner: root
+
+    group: root
+
+    recurse: yes
+ 
+# Note : Cette tâche suppose que tu as un fichier 'logo.png' dans 'roles/customize/files/'
+
+- name: "F-CUST-02 : Injection du logo personnalisé (optionnel)"
+
+  copy:
+
+    src: "logo.png"
+
+    dest: "{{ app_path }}/assets/logo.png"
+
+    mode: '0644'
+
+  ignore_errors: yes
+ 
+- name: "Appliquer le logo dans la configuration de Greenlight"
+
+  shell: |
+
+    docker exec greenlight-greenlight-1 bundle exec rails runner "Setting.find_by(var: 'brand_image')&.update(value: '/assets/logo.png')"
+
+  when: not ansible_check_mode
+
+  ignore_errors: yes
+ 
