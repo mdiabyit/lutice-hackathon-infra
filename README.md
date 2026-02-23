@@ -54,6 +54,12 @@ Pour garantir la **continuité de service** et la **fiabilité du code**, nous a
 
 **Supervision transverse :** En tant que responsable technique, **Rayan** assure la cohérence globale de l'architecture et l'intégration entre les pôles.
 
+<img src="https://github.com/le-rebours/2026-hack-lutice-gr4/blob/main/docs/trello.png">
+
+<img src="https://github.com/le-rebours/2026-hack-lutice-gr4/blob/main/docs/calendrier_teams.png">
+
+---
+
 ### 🔄 Méthodologie Agile
 Nous appliquons les principes du manifeste Agile pour assurer la flexibilité du projet :
 * **Daily Meetings :** * ☀️ **Matin (09h30 - 10h00) :** Planification et levée des blocages.
