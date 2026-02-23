@@ -166,7 +166,42 @@ Une fois l'IP renseignée, les données remontent instantanément sur nos tablea
 ## 🚀 Perspectives d'Évolution (V2)
 Pour rendre le projet 100% autonome ("Full Automation"), la prochaine étape consisterait à implémenter le **Service Discovery** de Prometheus. Cela permettrait à l'orchestrateur Flask d'injecter automatiquement l'IP de la nouvelle instance dans Prometheus via une API ou un fichier JSON dynamique, supprimant ainsi la dernière étape manuelle du processus.
 
+---
 
 
+### Bilan
+
+## 🚩 Analyse des Points Bloquants et Retours d'Expérience
+
+Le développement de ce POC (Proof of Concept) a été riche en enseignements. Nous avons identifié trois limites majeures qui constituent nos principaux axes d'amélioration pour une future version industrielle.
+
+### 1. Limites de Personnalisation par Client
+* **Problématique :** Nous souhaitions offrir une interface entièrement personnalisée (couleurs, thèmes, textes) pour chaque instance client.
+* **Point bloquant :** La modification dynamique du code source à l'intérieur des conteneurs applicatifs (Greenlight/BBB) via Ansible s'est révélée complexe et risquée pour la stabilité globale du service.
+* **Solution retenue :** Pour ce POC, nous avons priorisé la **stabilité**. La personnalisation se limite actuellement aux éléments externes (URL et logos via variables) afin de garantir un déploiement 100% fonctionnel.
+
+### 2. Gestion de Projet et Maturité de l'Équipe
+* **Problématique :** Coordination des flux de travail entre les différents pôles techniques en début de projet.
+* **Point bloquant :** Une répartition des rôles manquant de précision initiale et une communication asynchrone ont engendré une dette technique, causant un retard sur les premiers jalons.
+* **Mesures correctives :** * Instauration de **Daily Meetings** rigoureux (matin à 09h30 et soir à 16h40).
+    * Utilisation intensive de **Trello** pour le suivi des tickets et des jalons.
+    * Adoption du **Pair Programming** (binômes) pour résoudre les points techniques critiques.
+
+### 3. Supervision Semi-Automatisée (IP Manuelle)
+* **Problématique :** L'objectif était d'avoir un monitoring "Zero-Touch" totalement autonome.
+* **Point bloquant :** Si l'agent de collecte (**Node Exporter**) est installé automatiquement par Ansible sur chaque nouveau serveur, son intégration au tableau de bord central reste manuelle.
+
+---
+
+## 📊 Supervision et Observabilité (Pôle Monitoring)
+
+Pour garantir la haute disponibilité de nos services, nous avons intégré une stack complète de monitoring (**Prometheus & Grafana**). Cette étape permet de passer d'un déploiement aveugle à une infrastructure sous contrôle permanent.
+
+### 🤖 Automatisation et Limites Actuelles
+Dans notre "recette" Ansible, nous avons automatisé l'installation technique du monitoring :
+1. **Côté Client :** Ansible installe et lance automatiquement le conteneur **Docker Node Exporter** sur chaque nouvelle instance. Ce conteneur expose les métriques de santé du serveur.
+2. **Côté Master :** L'instance principale héberge **Grafana** et **Prometheus** sous Docker.
+
+> **⚠️ Note sur
 
 * **
