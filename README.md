@@ -72,6 +72,6 @@ Nous appliquons les principes du manifeste Agile pour assurer la flexibilité du
 
 ## 🛠️ Architecture Globale 
 
-<img src="https://github.com/le-rebours/2026-hack-lutice-gr4/blob/main/docs/architecture_globale.png">
+<img src="https://github.com/le-rebours/2026-hack-lutice-gr4/blob/main/docs/achitecture_globale.png">
 
 * **
