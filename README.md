@@ -100,30 +100,29 @@ Pour simuler une connectivité Cloud, nous avons implémenté **Ngrok**.
 ## 🏗️ Architecture & Optimisation de l'Arborescence
 Le projet a été structuré de manière modulaire afin de séparer les responsabilités. L'utilisation de **rôles Ansible** permet une maintenance simplifiée et une réutilisation du code pour différents environnements (Multi-cloud).
 
-
+```text
 .
-├── ansible.cfg           # Configuration Ansible (optimisation des connexions)
-├── api_ansible.py        # Orchestrateur Flask (API Backend)
-├── flask.log             # Logs d'exécution en temps réel
-├── inventory             # Gestion des parcs serveurs
-│   ├── group_vars        # Variables globales (all.yml)
-│   └── hosts.yml         # Inventaire dynamique
-├── playbooks             # Scénarios de déploiement
-│   ├── provision.yml     # Création de l'infrastructure
-│   ├── docker.yml        # Setup environnement
-│   └── site.yml          # Playbook maître (Point d'entrée)
-├── roles                 # Rôles isolés par fonction
-│   ├── scaleway_provision # Pilotage API Cloud
-│   ├── docker             # Installation moteur
-│   ├── greenlight         # Setup applicatif
-│   ├── nginx              # Configuration Web
-│   ├── tls                # Sécurisation SSL
-│   └── monitoring         # Setup Prometheus/Grafana
-└── vars
-    └── client.yml        # Variables injectées par l'orchestrateur
-
-
-
+├── ansible.cfg           # Paramétrage d'optimisation des connexions SSH
+├── api_ansible.py        # Orchestrateur central (Backend Flask)
+├── flask.log             # Journalisation des événements en temps réel
+├── inventory/            # Gestion de l'infrastructure
+│   ├── group_vars/       # Configuration commune à toutes les instances
+│   └── hosts.yml         # Inventaire dynamique des serveurs cibles
+├── playbooks/            # Scénarios d'automatisation
+│   ├── provision.yml     # Orchestration du déploiement Cloud
+│   ├── docker.yml        # Préparation des environnements isolés
+│   └── site.yml          # Point d'entrée principal (Master Playbook)
+├── roles/                # Briques logiques réutilisables
+│   ├── scaleway_provision # Pilotage de l'infrastructure Scaleway
+│   ├── docker             # Déploiement du moteur de conteneurisation
+│   ├── greenlight         # Configuration de la couche applicative
+│   ├── nginx              # Déploiement du serveur web & proxy
+│   ├── tls                # Gestion des certificats et de la sécurité
+│   └── monitoring         # Implémentation de la stack Prometheus/Grafana
+└── vars/
+    └── client.yml        # Variables dynamiques injectées par l'API
+    
+```
 ---
 
 ### 2️⃣ Phase de Mise en Production (Scaleway)
