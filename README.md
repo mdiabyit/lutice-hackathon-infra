@@ -62,7 +62,9 @@ Nous appliquons les principes du manifeste Agile pour assurer la flexibilité du
 
 ---
 
-## 🛠️ Prérequis
+## 🛠️ Architecture Globale 
 
-Avant l'installation, assurez-vous de disposer des éléments suivants :
+<img src="https://github.com/le-rebours/.github/raw/main/logo/lutice-header.png">
+<img src="https://github.com/le-rebours/2026-hack-lutice-gr4/blob/main/docs/Schema_fonctionnel.pdf">
+
 * **
