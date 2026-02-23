@@ -75,37 +75,98 @@ Nous appliquons les principes du manifeste Agile pour assurer la flexibilité du
 <img src="https://github.com/le-rebours/2026-hack-lutice-gr4/blob/main/docs/achitecture_globale.png">
 
 ---
+## 🧪 Stratégie de Développement : Du POC à l'Industrialisation
 
-## 🧪 Stratégie de Développement : Du POC à la Production
-
-Dans une démarche d'ingénierie agile, nous avons séparé le cycle de vie du projet en deux phases distinctes : une phase de prototypage local (POC) et une phase d'industrialisation sur le Cloud (Production).
+Dans une démarche d'ingénierie agile, nous avons structuré le projet en deux phases clés. L'objectif était de valider la viabilité de l'orchestrateur avant de déployer l'infrastructure finale.
 
 ---
 
 ### 1️⃣ Phase de POC (Proof of Concept)
-Avant de mobiliser des ressources sur Scaleway, nous avons validé notre stack technique dans un environnement local maîtrisé.
+Avant toute mise en production, nous avons créé un environnement de test local "bac à sable" pour éprouver notre stack.
 
-* **Environnement :** Machine Virtuelle Debian (Nœud de contrôle).
-* **Objectif :** Vérifier l'interopérabilité entre l'interface Symfony (Frontend) et l'orchestrateur Flask (Backend) sans dépendre d'une infrastructure distante coûteuse.
-* **Le défi du réseau :** Notre VM locale n'avait pas d'IP publique, rendant impossible la réception des requêtes (Webhooks) envoyées par Symfony.
+* **Environnement :** Machine Virtuelle Debian isolée.
+* **Validation de l'Orchestrateur :** Cette phase a servi à tester notre script **Flask**. Nous avons pu vérifier que l'API était capable de :
+    * Réceptionner des requêtes JSON.
+    * Gérer le **multithreading** (lancer Ansible en arrière-plan sans bloquer l'API).
+    * Streamer les logs d'exécution en temps réel.
+* **Le défi du réseau (NAT) :** Notre VM locale n'étant pas accessible depuis l'Internet public, nous ne pouvions pas recevoir les flux provenant de notre interface Symfony distante.
 
-#### 🛠️ Utilisation de Ngrok (Tunneling)
-Pour pallier l'absence d'IP publique, nous avons implémenté **Ngrok**. 
-* **Principe :** Ngrok crée un tunnel sécurisé entre notre port local `8080` et un point d'accès public sur leurs serveurs.
-* **Avantage :** Cela nous a permis d'obtenir une URL HTTPS temporaire (ex: `https://lutice-api.ngrok.app`) à renseigner dans Symfony.
-* **Résultat :** Nous avons pu tester le déclenchement des playbooks Ansible en temps réel depuis une machine distante comme si nous étions en production.
+#### 🛠️ Le rôle pivot de Ngrok (Tunneling)
+Pour simuler une connectivité Cloud, nous avons implémenté **Ngrok**.
+* **Principe :** Ngrok a créé un tunnel sécurisé exposant notre port `8080` local via une URL publique HTTPS.
+* **Résultat :** Cela nous a permis de valider l'intégralité de la chaîne : **Interface Web ➔ Ngrok ➔ Flask (POC) ➔ Ansible.** * **Sécurité :** Ce tunnel nous a permis de tester le comportement de l'orchestrateur face à des requêtes réelles sans ouvrir de ports de manière permanente sur notre réseau local.
 
 
 
 ---
 
 ### 2️⃣ Phase de Mise en Production (Scaleway)
-Une fois le workflow validé, nous avons procédé à la migration vers l'infrastructure cible chez Scaleway.
+Une fois que le POC a prouvé que Flask pilotait parfaitement Ansible, nous avons industrialisé la solution sur Scaleway.
 
-#### 🛰️ Migration de l'Architecture
-* **Synchronisation via Git :** L'intégralité de l'arborescence (Playbooks, Rôles, Scripts Python) a été transférée sur l'instance **Lutice-Master** via notre dépôt distant.
-* **Élimination de Ngrok :** En production, l'instance dispose d'une IP publique fixe. Nous avons configuré Nginx en tant que **Reverse Proxy** pour rediriger le flux du port `80` vers notre orchestrateur Flask sur le port `8080`.
+#### 🛰️ Migration et Mise à l'échelle
+* **Déploiement sur Lutice-Master :** L'ensemble de l'arborescence validée en POC a été cloné sur l'instance maître via **Git**.
+* **Transition Directe :** En production, nous avons remplacé le tunnel Ngrok par une exposition directe via l'IP publique de l'instance, protégée par un **Security Group** strict.
+* **Reverse Proxy :** Nginx a été configuré pour rediriger proprement le trafic web vers l'orchestrateur Flask, assurant une stabilité que Ngrok (outil de test) ne pouvait garantir.
 
-#### 🛡️
+---
+
+### 📈 Comparaison POC vs PRODUCTION
+
+| Caractéristique | Phase POC (Local) | Phase PRODUCTION (Cloud) |
+| :--- | :--- | :--- |
+| **Hébergement** | VM Debian (VirtualBox/VMware) | Instance Scaleway (Lutice-Master) |
+| **Orchestrateur** | Flask en mode Debug | Flask en mode Production |
+| **Connectivité** | **Tunnel Ngrok** (Exposition temporaire) | IP Publique + Nginx (Stable & Fixe) |
+| **Cible Ansible** | Serveurs locaux / Instances de test | Instances dynamiques Scaleway |
+| **Sécurité** | Accès restreint par Ngrok | Security Groups & Filtrage IP |
+
+---
+
+## 🔗 Interconnexion et Flux de Production (End-to-End)
+
+La force du projet Lutice réside dans l'intégration invisible des trois pôles techniques. En production, nous avons réussi à créer une chaîne totalement automatisée où l'intervention humaine est réduite à la simple supervision.
+
+### 🔄 Le Cycle de Déploiement Automatisé
+Lorsqu'un client commande une instance, le flux suivant se déclenche sans aucune action manuelle de l'administrateur :
+
+1.  **Saisie (Pôle Dev/Symfony) :** L'utilisateur remplit le formulaire (Nom, Email, Offre). Symfony valide les données et les transmet via une requête sécurisée à l'orchestrateur.
+2.  **Réception (Pôle Orchestration/Flask) :** L'orchestrateur Flask réceptionne les paramètres, prépare les variables d'environnement et instancie un thread dédié.
+3.  **Exécution (Pôle Infra/Ansible) :** Ansible reçoit "l'ordre" et lance la recette complète :
+    * Provisioning de l'instance chez **Scaleway**.
+    * Installation de **Docker** et des conteneurs applicatifs.
+    * Configuration du Reverse Proxy **Nginx** et génération du certificat **SSL**.
+4.  **Finalisation :** L'URL du service prêt à l'emploi est générée automatiquement.
+
+> **"Zero-Touch Administration" :** Notre rôle se limite désormais à la lecture des logs via l'interface de streaming. L'orchestrateur transforme une tâche complexe de 30 minutes en un processus autonome de quelques minutes.
+
+
+
+---
+
+## 📊 Supervision et Observabilité (Pôle Monitoring)
+
+Pour garantir la haute disponibilité de nos services, nous avons intégré une stack complète de monitoring (Prometheus & Grafana). Cette étape permet de passer d'un déploiement aveugle à une infrastructure sous contrôle permanent.
+
+### 🤖 Automatisation et Limites Actuelles
+Dans notre "recette" Ansible, nous avons automatisé l'installation technique du monitoring :
+1.  **Côté Client :** Ansible installe et lance automatiquement le conteneur **Docker Node Exporter** sur chaque nouvelle instance. Ce conteneur expose les métriques de santé du serveur.
+2.  **Côté Master :** L'instance principale héberge **Grafana** et **Prometheus** sous Docker.
+
+> **⚠️ Note sur l'interconnexion :** Dans cette version actuelle du projet, la déclaration de la nouvelle cible dans Prometheus nécessite une **action manuelle**. Une fois l'instance client créée, nous devons renseigner son adresse IP dans le fichier de configuration de Prometheus (`prometheus.yml`) sur le Master pour que le flux de données soit activé.
+
+
+
+### 📈 Visualisation sur Grafana
+Une fois l'IP renseignée, les données remontent instantanément sur nos tableaux de bord :
+* **Suivi en temps réel :** CPU, RAM, et débit réseau de l'instance de base et des instances clients.
+* **Interface Centralisée :** Un seul point d'entrée pour surveiller l'ensemble du parc déployé.
+
+---
+
+## 🚀 Perspectives d'Évolution (V2)
+Pour rendre le projet 100% autonome ("Full Automation"), la prochaine étape consisterait à implémenter le **Service Discovery** de Prometheus. Cela permettrait à l'orchestrateur Flask d'injecter automatiquement l'IP de la nouvelle instance dans Prometheus via une API ou un fichier JSON dynamique, supprimant ainsi la dernière étape manuelle du processus.
+
+
+
 
 * **
