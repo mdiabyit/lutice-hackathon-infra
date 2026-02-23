@@ -95,7 +95,7 @@ Pour simuler une connectivité Cloud, nous avons implémenté **Ngrok**.
 * **Principe :** Ngrok a créé un tunnel sécurisé exposant notre port `8080` local via une URL publique HTTPS.
 * **Résultat :** Cela nous a permis de valider l'intégralité de la chaîne : **Interface Web ➔ Ngrok ➔ Flask (POC) ➔ Ansible.** * **Sécurité :** Ce tunnel nous a permis de tester le comportement de l'orchestrateur face à des requêtes réelles sans ouvrir de ports de manière permanente sur notre réseau local.
 
-# 🚀 Lutice - Plateforme d'Orchestration Automatisée
+---
 
 ## 🏗️ Architecture & Optimisation de l'Arborescence
 Le projet a été structuré de manière modulaire afin de séparer les responsabilités. L'utilisation de **rôles Ansible** permet une maintenance simplifiée et une réutilisation du code pour différents environnements (Multi-cloud).
