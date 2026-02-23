@@ -74,4 +74,38 @@ Nous appliquons les principes du manifeste Agile pour assurer la flexibilité du
 
 <img src="https://github.com/le-rebours/2026-hack-lutice-gr4/blob/main/docs/achitecture_globale.png">
 
+---
+
+## 🧪 Stratégie de Développement : Du POC à la Production
+
+Dans une démarche d'ingénierie agile, nous avons séparé le cycle de vie du projet en deux phases distinctes : une phase de prototypage local (POC) et une phase d'industrialisation sur le Cloud (Production).
+
+---
+
+### 1️⃣ Phase de POC (Proof of Concept)
+Avant de mobiliser des ressources sur Scaleway, nous avons validé notre stack technique dans un environnement local maîtrisé.
+
+* **Environnement :** Machine Virtuelle Debian (Nœud de contrôle).
+* **Objectif :** Vérifier l'interopérabilité entre l'interface Symfony (Frontend) et l'orchestrateur Flask (Backend) sans dépendre d'une infrastructure distante coûteuse.
+* **Le défi du réseau :** Notre VM locale n'avait pas d'IP publique, rendant impossible la réception des requêtes (Webhooks) envoyées par Symfony.
+
+#### 🛠️ Utilisation de Ngrok (Tunneling)
+Pour pallier l'absence d'IP publique, nous avons implémenté **Ngrok**. 
+* **Principe :** Ngrok crée un tunnel sécurisé entre notre port local `8080` et un point d'accès public sur leurs serveurs.
+* **Avantage :** Cela nous a permis d'obtenir une URL HTTPS temporaire (ex: `https://lutice-api.ngrok.app`) à renseigner dans Symfony.
+* **Résultat :** Nous avons pu tester le déclenchement des playbooks Ansible en temps réel depuis une machine distante comme si nous étions en production.
+
+
+
+---
+
+### 2️⃣ Phase de Mise en Production (Scaleway)
+Une fois le workflow validé, nous avons procédé à la migration vers l'infrastructure cible chez Scaleway.
+
+#### 🛰️ Migration de l'Architecture
+* **Synchronisation via Git :** L'intégralité de l'arborescence (Playbooks, Rôles, Scripts Python) a été transférée sur l'instance **Lutice-Master** via notre dépôt distant.
+* **Élimination de Ngrok :** En production, l'instance dispose d'une IP publique fixe. Nous avons configuré Nginx en tant que **Reverse Proxy** pour rediriger le flux du port `80` vers notre orchestrateur Flask sur le port `8080`.
+
+#### 🛡️
+
 * **
