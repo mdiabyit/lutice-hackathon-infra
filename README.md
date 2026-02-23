@@ -21,10 +21,7 @@
 | Dev x   | Clément x Salim |
 | Admin x       | Lilou Mohamed Rayan Salim |
 
-
-
-Trello : [https://trello.com/invite/b/699427d816e652c91553c6ed/ATTIcb56a7c457224a95ce9ca85e92041fc5691A86E3/projet-lutice](url)
-
+---
 
 # 🚀 Lutice - Plateforme d'Orchestration Automatisée
 
@@ -65,8 +62,11 @@ Pour garantir la **continuité de service** et la **fiabilité du code**, nous a
 ### 🔄 Méthodologie Agile
 Nous appliquons les principes du manifeste Agile pour assurer la flexibilité du projet :
 * **Daily Meetings :** * ☀️ **Matin (09h30 - 10h00) :** Planification et levée des blocages.
-  * 🌙 **Soir (16h40 - 17h00) :** Restitution et analyse des objectifs atteints.
+  * 🌙 **Soir (16h40 - 17h00) :** Restitution, analyse des objectifs atteints ainsi que les points bloquants.
 * **Suivi Trello :** Gestion du backlog, définition des **jalons (milestones)** et attribution nominative des tickets.
+
+* 
+Trello : [https://trello.com/invite/b/699427d816e652c91553c6ed/ATTIcb56a7c457224a95ce9ca85e92041fc5691A86E3/projet-lutice](url)
 
 ---
 
