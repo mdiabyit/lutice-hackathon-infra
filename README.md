@@ -58,7 +58,7 @@ Pour garantir la **continuité de service** et la **fiabilité du code**, nous a
 
 ---
 
-<img src="https://github.com/le-rebours/2026-hack-lutice-gr4/blob/main/docs/calendrier_teams.png">
+<img src="https://github.com/le-rebours/2026-hack-lutice-gr4/blob/main/docs/calendirer_teams.png">
 
 ---
 
