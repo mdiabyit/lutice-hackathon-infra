@@ -172,35 +172,51 @@ Pour rendre le projet 100% autonome ("Full Automation"), la prochaine étape con
 
 ## 🚩 Analyse des Points Bloquants et Retours d'Expérience
 
-Le développement de ce POC (Proof of Concept) a été riche en enseignements. Nous avons identifié trois limites majeures qui constituent nos principaux axes d'amélioration pour une future version industrielle.
+Le développement de ce POC (Proof of Concept) a été riche en enseignements. Nous avons identifié quatre limites majeures qui constituent nos principaux axes d'amélioration pour une future version industrielle.
 
-### 1. Limites de Personnalisation par Client
-* **Problématique :** Nous souhaitions offrir une interface entièrement personnalisée (couleurs, thèmes, textes) pour chaque instance client.
-* **Point bloquant :** La modification dynamique du code source à l'intérieur des conteneurs applicatifs (Greenlight/BBB) via Ansible s'est révélée complexe et risquée pour la stabilité globale du service.
-* **Solution retenue :** Pour ce POC, nous avons priorisé la **stabilité**. La personnalisation se limite actuellement aux éléments externes (URL et logos via variables) afin de garantir un déploiement 100% fonctionnel.
+### 1. Gestion du DNS (Domaines Personnalisés)
+* **Problématique :** Nous souhaitions que chaque instance client soit accessible via un nom de domaine propre (ex: `client1.lutice.fr`).
+* **Point bloquant :** L'automatisation de la création d'enregistrements DNS (Type A) via l'API de notre registraire s'est avérée complexe à intégrer dans le temps imparti. 
+* **Solution de secours :** Pour ce POC, les instances sont accessibles directement via leur **IP publique**. La mise en place d'un serveur DNS faisant autorité ou l'utilisation d'une API comme Cloudflare reste une priorité pour la V2.
 
-### 2. Gestion de Projet et Maturité de l'Équipe
+### 2. Limites de Personnalisation par Client
+* **Problématique :** Nous souhaitions offrir une interface entièrement personnalisée (couleurs, thèmes, textes) pour chaque instance.
+* **Point bloquant :** La modification dynamique du code source à l'intérieur des conteneurs applicatifs (Greenlight/BBB) via Ansible s'est révélée risquée pour la stabilité du service.
+* **Solution retenue :** Nous avons priorisé la **stabilité**. La personnalisation actuelle se limite aux éléments externes (logos via variables) afin de garantir un déploiement 100% fonctionnel.
+
+### 3. Gestion de Projet et Maturité de l'Équipe
 * **Problématique :** Coordination des flux de travail entre les différents pôles techniques en début de projet.
-* **Point bloquant :** Une répartition des rôles manquant de précision initiale et une communication asynchrone ont engendré une dette technique, causant un retard sur les premiers jalons.
-* **Mesures correctives :** * Instauration de **Daily Meetings** rigoureux (matin à 09h30 et soir à 16h40).
-    * Utilisation intensive de **Trello** pour le suivi des tickets et des jalons.
-    * Adoption du **Pair Programming** (binômes) pour résoudre les points techniques critiques.
+* **Point bloquant :** Une répartition des rôles manquant de précision initiale a engendré une dette technique, causant un retard sur les premiers jalons.
+* **Mesures correctives :** * Instauration de **Daily Meetings** rigoureux (09h30 et 16h40).
+    * Utilisation intensive de **Trello** pour le suivi des tickets.
+    * Adoption du **Pair Programming** (binômes) pour résoudre les points critiques.
 
-### 3. Supervision Semi-Automatisée (IP Manuelle)
+### 4. Supervision Semi-Automatisée (IP Manuelle)
 * **Problématique :** L'objectif était d'avoir un monitoring "Zero-Touch" totalement autonome.
-* **Point bloquant :** Si l'agent de collecte (**Node Exporter**) est installé automatiquement par Ansible sur chaque nouveau serveur, son intégration au tableau de bord central reste manuelle.
+* **Point bloquant :** Si l'agent (**Node Exporter**) est installé automatiquement, son intégration au tableau de bord central reste manuelle.
 
 ---
 
 ## 📊 Supervision et Observabilité (Pôle Monitoring)
 
-Pour garantir la haute disponibilité de nos services, nous avons intégré une stack complète de monitoring (**Prometheus & Grafana**). Cette étape permet de passer d'un déploiement aveugle à une infrastructure sous contrôle permanent.
+Pour garantir la haute disponibilité de nos services, nous avons intégré une stack complète de monitoring (**Prometheus & Grafana**). 
 
 ### 🤖 Automatisation et Limites Actuelles
 Dans notre "recette" Ansible, nous avons automatisé l'installation technique du monitoring :
-1. **Côté Client :** Ansible installe et lance automatiquement le conteneur **Docker Node Exporter** sur chaque nouvelle instance. Ce conteneur expose les métriques de santé du serveur.
+1. **Côté Client :** Ansible installe et lance automatiquement le conteneur **Docker Node Exporter**.
 2. **Côté Master :** L'instance principale héberge **Grafana** et **Prometheus** sous Docker.
 
-> **⚠️ Note sur
+> **⚠️ Note sur l'interconnexion :** Dans cette version, la déclaration de la nouvelle cible dans Prometheus nécessite une **action manuelle**. Il faut renseigner l'adresse IP de l'instance client dans le fichier `prometheus.yml` sur le Master.
 
+### 📈 Visualisation sur Grafana
+Une fois l'IP renseignée, les données remontent instantanément :
+* **Suivi en temps réel :** CPU, RAM, et débit réseau du Master et des clients.
+* **Interface Centralisée :** Un seul point d'entrée pour surveiller l'ensemble du parc.
+
+---
+
+## 🚀 Perspectives d'Évolution (V2)
+1. **Automatisation DNS :** Couplage avec une API DNS pour générer des sous-domaines automatiquement.
+2. **Full Monitoring :** Implémentation du **Service Discovery** de Prometheus pour supprimer l'ajout manuel d'IP.
+3. **Orchestration Avancée :** Injecter dynamiquement les certificats SSL Let's Encrypt via le DNS Challenge.
 * **
