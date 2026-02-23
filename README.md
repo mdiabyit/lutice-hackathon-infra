@@ -18,8 +18,8 @@
 | Role                      | Name             |
 |---------------------------|------------------|
 | Supervisor       | [Benoit Foujols](https://github.com/bfoujols)|
-| Dev x   |  |
-| Admin x       |  |
+| Dev x   | Clément x Salim |
+| Admin x       | Lilou Mohamed Rayan Salim |
 
 
 
