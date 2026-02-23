@@ -162,12 +162,6 @@ Une fois l'IP renseignée, les données remontent instantanément sur nos tablea
 
 ---
 
-## 🚀 Perspectives d'Évolution (V2)
-Pour rendre le projet 100% autonome ("Full Automation"), la prochaine étape consisterait à implémenter le **Service Discovery** de Prometheus. Cela permettrait à l'orchestrateur Flask d'injecter automatiquement l'IP de la nouvelle instance dans Prometheus via une API ou un fichier JSON dynamique, supprimant ainsi la dernière étape manuelle du processus.
-
----
-
-
 ### Bilan
 
 ## 🚩 Analyse des Points Bloquants et Retours d'Expérience
